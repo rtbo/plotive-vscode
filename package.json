@@ -1,0 +1,30 @@
+{
+  "name": "plotive-vscode",
+  "displayName": "Plotive VSCode",
+  "description": "VS Code extension for plotive",
+  "publisher": "rtbo",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "pdsl",
+      "aliases": ["Plotive DSL", "plotive", "pdsl"],
+      "extensions": ["pltv", "plotive", "pdsl"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "pdsl",
+      "scopeName": "source.pdsl",
+      "path": "./syntaxes/pdsl.tmLanguage.json"
+    }]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rtbo/plotive-vscode.git"
+  }
+}
